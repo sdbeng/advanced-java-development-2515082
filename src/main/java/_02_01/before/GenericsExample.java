@@ -9,7 +9,6 @@ public class GenericsExample {
 
         List shapes = new ArrayList();
         shapes.add("Circle");
-        System.out.println(shapes.get(0));
 
     }
 
