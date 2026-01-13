@@ -7,8 +7,9 @@ public class GenericsExample {
 
     public static void main(String[] args) {
 
-        List shapes = new ArrayList();
+        List<String> shapes = new ArrayList<>();
         shapes.add("Circle");
+        System.out.println(shapes.get(0));
 
     }
 
